@@ -1,6 +1,4 @@
 test_that("resample-returns-expected-size", {
-  library(cureplots)
-  library(ggplot2)
   #  ## basic example
   #  set.seed(2000)
   #  ## Define parameters.
